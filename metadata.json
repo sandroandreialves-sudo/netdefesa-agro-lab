@@ -1,0 +1,6 @@
+{
+  "name": "NetDefesa Agro Lab",
+  "description": "Plataforma demonstrativa de segurança cibernética em comunicação IoT agrícola para a Fazenda Experimental Cerrado Digital, com arquitetura interativa, laboratório simulado, gestão de ativos, matriz de riscos 5x5, requisitos com evidências e exportação de relatório PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy-950: #061121;
+  --color-navy-900: #0b192e;
+  --color-navy-850: #0f223d;
+  --color-navy-800: #152d4f;
+  --color-navy-700: #1e3b66;
+}
+
+@layer base {
+  :root {
+    --background: #061121;
+    --foreground: #f1f5f9;
+    --card: #0b192e;
+    --card-foreground: #f1f5f9;
+    --popover: #0f223d;
+    --popover-foreground: #f1f5f9;
+    --primary: #10b981;
+    --primary-foreground: #03221a;
+    --secondary: #0f223d;
+    --secondary-foreground: #e2e8f0;
+    --muted: #112440;
+    --muted-foreground: #94a3b8;
+    --accent: #06b6d4;
+    --accent-foreground: #042029;
+    --destructive: #ef4444;
+    --destructive-foreground: #fef2f2;
+    --border: #1b3458;
+    --input: #1b3458;
+    --ring: #22d3ee;
+    --radius: 0.625rem;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    background-color: #061121;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for dark navy surfaces */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #061121;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1b3458;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #274a7a;
+}
+
+/* Smooth architectural packet flow animation */
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+.animate-flow {
+  animation: flowDash 1.4s linear infinite;
+}
+
+.animate-flow-fast {
+  animation: flowDash 0.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-flow,
+  .animate-flow-fast {
+    animation: none;
+  }
+}
